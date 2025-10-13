@@ -1,0 +1,60 @@
+
+
+# Table of content
+ #### 1.[Introduction](#Introduction)
+
+   1.1 [What is the Game Plan?](#What-is-the-Game-Plan?)
+
+   1.2 Why Game Plan Matters?
+
+2.Accessing the game plan
+
+   2.1 How to access the game plan menu
+
+   2.2 Overview of the Game plan interface
+3.[Formation Setup]
+
+3.1[What is a formation?]
+
+3.2[How t select a formation]
+
+3.3[How to customize a formation]
+
+#### 4.[Playing Style] 
+
+4.1 [What is a Playing Style]
+
+4.2[How to Select a Playing Style]
+
+4.3[Different Types of Playing Styles]
+
+4.3.1[Possession Game]
+
+4.3.2[Quick Counter]
+
+4.3.3[Long Ball Counter]
+
+4.3.4[Out Wide]
+
+4.3.5[Long Ball]
+
+#### 5.[Manager] 
+
+5.1[Who  is a manager]
+
+5.2[Role and Importance of Manager]
+
+5.3[How to Select a Good Manager]
+
+#### 6.[Substitute & Reserves]
+
+6.1[What is a Substitute Player?]
+
+6.2[What is a Reserve Player?]
+
+6.3[Difference Between Substitute & Reserve Player?]
+  
+
+ 
+
+
