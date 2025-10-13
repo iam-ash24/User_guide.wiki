@@ -1,4 +1,4 @@
 
 # 1.Introduction
 
-## What is the Game Plan
+## 1.1 What is the Game Plan?
