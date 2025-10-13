@@ -1,8 +1,8 @@
 
 
 # Table of Content
- #### 1.[Introduction](#Introduction)
-  1.1 [What is the Game Plan?](#What-is-the-Game-Plan?)
+ #### 1.[Introduction]()
+  1.1 [What is the Game Plan?]()
 
    1.2[Why Game Plan Matters?](#Why-Game-Plan-Matters?)
 
