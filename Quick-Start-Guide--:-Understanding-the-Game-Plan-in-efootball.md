@@ -6,9 +6,9 @@
 
    1.2[Why Game Plan Matters?](#Why-Game-Plan-Matters?)
 
-#### 2.[Accessing the game plan](#Accessing-the-game-plan)
+#### 2.[Accessing the Game plan](#Accessing-the-Game-plan)
 
-   2.1[How to access the game plan menu](#How-to-access-the-game-plan-menu)
+   2.1[How to access the Game Plan menu](#How-to-access-the-Game-Plan-menu)
 
    2.2[Overview of the Game plan interface](#Overview-of-the-Game-plan-interface)
 #### 3.[Formation Setup](#Formation-Setup)
