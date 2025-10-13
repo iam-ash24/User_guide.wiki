@@ -7,12 +7,12 @@
 
    1.2 Why Game Plan Matters?
 
-2.Accessing the game plan
+#### 2.Accessing the game plan
 
    2.1 How to access the game plan menu
 
    2.2 Overview of the Game plan interface
-3.[Formation Setup]
+#### 3.[Formation Setup]
 
 3.1[What is a formation?]
 
