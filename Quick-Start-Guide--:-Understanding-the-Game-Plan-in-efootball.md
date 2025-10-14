@@ -15,7 +15,7 @@
 
 3.1[What is a formation?](#What-is-a-formation?)
 
-3.2[How t0 select a formation](#How-to-select-a-formation)
+3.2[How to select a formation](#How-to-select-a-formation)
 
 3.3[How to Customize a Formation](#How-to-Customize-a-Formation)
 
@@ -143,6 +143,28 @@ Your team focuses on using the wings for attacks. Wingers and full-backs move al
 
 This strategy is about playing direct football. Your team sends long passes from defense or midfield to the strikers, skipping midfield build-up. It’s a quick way to attack but depends on having tall and strong forwards.
 
- 
+ # 5. Manager
+### 5.1 Who is a Manager?
+ The manager is the person who controls almost every part of your Game Plan. They handle formation changes, assign playing styles, and give individual instructions to players to make sure the team performs well on the field.
+
+### 5.2 How to Select a Good Manager
+
+To select a good manager, first choose your preferred playstyle, such as Possession or Quick Counter. Next, find a manager with high proficiency in that playstyle and sign them. After signing, go to the Game Plan, click the manager’s image, use the Change Manager option, select the manager you want, and press Confirm to replace your existing manager with the new one.
+
+
+# 6. Substitute & Reserve Players
+
+### 6.1 What Are Substitute Players?
+
+Substitutes are the players on your bench. You can bring them into the game to replace tired or underperforming players.
+
+![WhatsApp Image 2025-10-14 at 13 15 01_cd0e52f1](https://github.com/user-attachments/assets/d7362a61-7ba2-4cf8-bc7a-71c5ff559a44)
+
+### 6.2 What Are Reserve Players?
+
+Reserve players are the extra squad members who are not available during the match. You can move them to the bench before a game if you want to use them later.
+
+![WhatsApp Image 2025-10-14 at 13 15 01_c1bd9796](https://github.com/user-attachments/assets/8130f657-8d28-4f31-a0df-0f768320b38e)
+
 
 
