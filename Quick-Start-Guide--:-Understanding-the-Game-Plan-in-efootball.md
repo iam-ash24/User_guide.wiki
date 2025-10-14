@@ -4,52 +4,50 @@
  #### 1.[Introduction](#1introduction-1)
   1.1 [What is the Game Plan?](#11-what-is-the-game-plan)
 
-   1.2[Why Game Plan Matters?](#Why-Game-Plan-Matters?)
+   1.2[Why Game Plan Matters?](#12why-game-plan-matters)
 
-#### 2.[Accessing the Game plan](#Accessing-the-Game-plan)
+#### 2.[Accessing the Game plan](#2accessing-the-game-plan-1)
 
-   2.1[How to access the Game Plan menu](#How-to-access-the-Game-Plan-menu)
+   2.1[How to access the Game Plan menu](#21-how-to-access-the-game-plan-menu)
 
-   2.2[Overview of the Game plan interface](#Overview-of-the-Game-plan-interface)
-#### 3.[Formation Setup](#Formation-Setup)
+   2.2[Overview of the Game plan interface](#22-overview-of-the-game-plan-interface)
+#### 3.[Formation Setup](#3formation-setup-1)
 
-3.1[What is a formation?](#What-is-a-formation?)
+3.1[What is a formation?](#31-what-is-a-formation)
 
-3.2[How to select a formation](#How-to-select-a-formation)
+3.2[How to select a formation](#32-how-to-select-a-formation)
 
-3.3[How to Customize a Formation](#How-to-Customize-a-Formation)
+3.3[How to Customize a Formation](#33--how-to-customize-a-formation)
 
-#### 4.[Playing Style](#Playing-Style) 
+#### 4.[Playing Style](#4playing-style-1) 
 
-4.1 [What is a Playing Style](#What-is-a-Playing-Style)
+4.1 [What is a Playing Style?](#41-what-is-a-playing-style)
 
-4.2[How to Select a Playing Style](#How-to-Select-a-Playing-Style)
+4.2[How to Select a Playing Style](#42-how-to-select-a-playstyle)
 
-4.3[Different Types of Playing Styles](#Different-Types-of-Playing-Styles)
+4.3[Different Types of Playing Styles](#43-different-types-of-playstyles)
 
-4.3.1[Possession Game](#Possession-Game)
+4.3.1[Possession Game](#431-possession-game)
 
-4.3.2[Quick Counter](#Quick-Counter)
+4.3.2[Quick Counter](#432-Quick-Counter)
 
-4.3.3[Long Ball Counter](#Long-Ball-Counter)
+4.3.3[Long Ball Counter](#433-Long-Ball-Counter)
 
-4.3.4[Out Wide](#Out-Wide)
+4.3.4[Out Wide](#434-Out-Wide)
 
 4.3.5[Long Ball](#Long-Ball)
 
-#### 5.[Manager](#Manager)
+#### 5.[Manager](#5-manager)
 
-5.1[Who is a manager](#Who-is-a-Manager)
+5.1[Who is a manager](#51-who-is-a-manager)
 
-5.2[Role and Importance of Manager](#Role-and-Importance-of-Manager)
+5.2[How to Select a Good Manager](#52-How-to-Select-a-Good-Manager)
 
-5.3[How to Select a Good Manager](#How-to-Select-a-Good-Manager)
+#### 6.[Substitute & Reserves](#6-substitute--reserve-players)
 
-#### 6.[Substitute & Reserves](#Substitute-&-Reserves)
+6.1[What Are Substitute Player?](#61-what-are-substitute-players)
 
-6.1[What is a Substitute Player?](#What-is-a-Substitute-Player?)
-
-6.2[What is a Reserve Player?](#What-is-a-Reserve-Player?)
+6.2[What Are Reserve Player?](#62-what-are-reserve-players)
 
 6.3[Difference Between Substitute & Reserve Player?](#Difference-Between-Substitute-&-Reserve-Player?)
 
@@ -98,7 +96,7 @@ _**Game Plan → Click on Manager’s Image → Formation Change → Choose Your
 
 ![WhatsApp Image 2025-10-13 at 22 18 50_bde9c88b](https://github.com/user-attachments/assets/b2a9f3ac-0a82-429e-b017-6448dcc238d3)
 
-### 3.2  How to Customize a Formation
+### 3.3  How to Customize a Formation
 
 
 
