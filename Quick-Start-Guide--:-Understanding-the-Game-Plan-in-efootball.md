@@ -49,7 +49,7 @@
 
 6.2[What Are Reserve Player?](#62-what-are-reserve-players)
 
-6.3[Difference Between Substitute & Reserve Player?](#Difference-Between-Substitute-&-Reserve-Player?)
+
 
 
 
