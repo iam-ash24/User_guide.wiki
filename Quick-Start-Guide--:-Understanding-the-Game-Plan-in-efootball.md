@@ -92,17 +92,56 @@ _**From the Main Menu, go to My Team → Game Plan.**_
 
 A formation shows how your players are placed on the field. It decides how your team attacks and defends.
 
-### 3.2 How to select a formation
+### 3.2 How to select a Formation
 
 _**Game Plan → Click on Manager’s Image → Formation Change → Choose Your Preferred Formation (e.g., 4-3-3, 4-2-1-3, 4-4-2)**_
 
 ![WhatsApp Image 2025-10-13 at 22 18 50_bde9c88b](https://github.com/user-attachments/assets/b2a9f3ac-0a82-429e-b017-6448dcc238d3)
 
+### 3.2  How to Customize a Formation
 
 
 
+**Game Plan → Click the Arrow Symbol at the Bottom → Adjust Player Positions or Roles → Click the Tick (✔) Icon to Save Changes**
 
-  
+![WhatsApp Image 2025-10-14 at 11 26 45_0924d257](https://github.com/user-attachments/assets/5240a2da-d389-4125-9a06-615faf6b7bef)
+
+
+# 4.Playing Style
+
+### 4.1 What is a Playing Style?
+
+A playstyle controls how your team moves, passes, and attacks during the match.
+
+### 4.2 How to Select a Playstyle 
+
+**Game Plan → Click on Manager’s Image → Team Playstyle → Choose Your Preferred Playstyle → Press “Done” to Save**
+
+![WhatsApp Image 2025-10-14 at 11 45 14_10fc7937](https://github.com/user-attachments/assets/9a4a3e8a-c4c5-4714-80a8-d3e01c36bba5)
+
+### 4.3 Different Types of Playstyles
+
+
+##### 4.3.1 Possession Game
+
+In this style, your team focuses on keeping the ball and building attacks slowly. Players pass the ball around patiently, waiting for the right moment to break through the defense. It’s great if you like controlling the pace of the match and playing smart football.
+
+##### 4.3.2 Quick Counter
+
+  This style focuses on fast attacks right after winning the ball. Your players quickly move forward, aiming to catch the opponent off guard before they can organize their defense.
+
+##### 4.3.3 Long Ball Counter
+
+in this setup, your defenders and midfielders send long passes to the attackers after regaining possession. It’s useful when you have strong strikers who can win headers or hold up the ball.
+
+##### 4.3.4 Out Wide
+
+Your team focuses on using the wings for attacks. Wingers and full-backs move along the sides to deliver crosses into the box for strikers to score
+
+##### 4.3.5 Long Ball
+
+
+This strategy is about playing direct football. Your team sends long passes from defense or midfield to the strikers, skipping midfield build-up. It’s a quick way to attack but depends on having tall and strong forwards.
 
  
 
