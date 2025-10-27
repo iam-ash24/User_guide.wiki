@@ -5,27 +5,27 @@
 
 ###  1.[Introduction](#introduction)
 
-  #### 1.1 What is WordPress?
+  #### 1.1 [What is WordPress?](#11-what-is-wordpress-1)
 
-####     1.2 What is the importance of  the dashboard  in WordPress?
-###  2.Understanding the Dashboard Layout
+####     1.2 [What is the importance of  the dashboard  in WordPress?](#12-what-is-the-importance-of--the-dashboard--in-wordpress-1)
+###  2.[Understanding the Dashboard Layout](#2understanding-the-dashboard-layout-1)
 
-###  3.Creating Your First Post
+###  3.[Creating Your First Post](#3creating-your-first-post-1)
 
-###  4.Adding Media
+###  4.[Adding Media](#4adding-media-1)
 
-###  5.Customizing Your site Appearance
+###  5.[Customizing Your site Appearance](#5customizing-your-site-appearance-1)
 
-###  6.Installing Plugins
+###  6.[Installing Plugins](#6installing-plugins-1)
 
-###  7. Managing Users
+###  7. [Managing Users](#7-managing-users-1)
 
-###  8.General Settings Overview
-
-
+###  8.[General Settings Overview](#8general-settings-overview-1)
 
 
-# Introduction
+
+
+# 1.Introduction
 
 ### 1.1 What is WordPress?
 
