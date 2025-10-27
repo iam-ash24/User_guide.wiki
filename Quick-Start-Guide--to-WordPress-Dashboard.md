@@ -1,9 +1,9 @@
-**"Work in progress"**
+
 
 
 # **Table Of Content**
 
-###  1.[Introduction](#introduction)
+###  1.[Introduction]#1introduction-1)
 
   #### 1.1 [What is WordPress?](#11-what-is-wordpress-1)
 
