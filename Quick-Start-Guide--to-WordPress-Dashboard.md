@@ -54,7 +54,8 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 ##  3.Creating Your First Post
 
-* From the sidebar, go to Posts → Add Post   .
+  For Creating Your First Post
+*  Go to Posts → Add Post   .
 
 * Enter a Title for your post.
 
