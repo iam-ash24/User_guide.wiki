@@ -37,7 +37,7 @@ WordPress is one of the world’s most popular platforms for creating websites a
 The WordPress Dashboard is the central control panel where you can manage your website’s design, content, settings, and plugins.
 
 
- 2.Understanding the Dashboard Layout
+##  2.Understanding the Dashboard Layout
 
   | Selection | Description |
 --- | ---
@@ -52,7 +52,7 @@ The WordPress Dashboard is the central control panel where you can manage your w
  | Settings | 	Configure your site title, timezone, and other preferences |
 
 
- 3.Creating Your First Post
+##  3.Creating Your First Post
 
 * From the sidebar, go to Posts → Add Post   .
 
@@ -68,11 +68,72 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 
 
+###  4.Adding Media 
+
+
+* Click Media → Add Media File.
+
+* Upload images, videos, or documents.
+
+
+![WhatsApp Image 2025-10-27 at 18 56 24_0a039f7c](https://github.com/user-attachments/assets/3e118628-3736-40c1-b0e9-609161a04643)
 
 
 
+## 5.Customizing Your site Appearance
 
 
+* Go to Appearance → Themes to change the overall design.
 
+* Click Customize to adjust your site’s colors, fonts, and layout.
 
+![WhatsApp Image 2025-10-27 at 19 19 13_75c962f4](https://github.com/user-attachments/assets/258fba46-1393-4d66-8bae-ded2bc693096)
+
+## 6.Installing Plugins
  
+
+* Go to Plugins → Add New.
+
+* Search for a plugin .
+
+* Click Install Now, then Activate.
+
+
+![WhatsApp Image 2025-10-27 at 19 31 07_6fdd7cf3](https://github.com/user-attachments/assets/e14a1076-6832-4ab0-9c18-0e9b0ce1b0b5)
+
+**Some Examples of Popular Plugins**
+
+* Yoast SEO – for search optimization.
+
+* Contact Form 7 – for easy contact forms.
+
+* WPForms – drag-and-drop form builder.
+
+* Jetpack – for performance and security.
+
+
+ ##  7. Managing Users
+
+* Go to Users → Add New.
+
+* Enter the person’s email or username.
+
+* Assign a role
+ 
+* Send Invitation
+
+![WhatsApp Image 2025-10-27 at 19 51 24_d866637f](https://github.com/user-attachments/assets/c515787b-5752-4886-9108-4ff817042a41)
+
+##  8.General Settings Overview
+
+* Go to Settings → General to:
+
+* Change your Site Title and Tagline.
+
+* Set the Time Zone and Date Format.
+
+* Update the Admin Email Address.
+
+![WhatsApp Image 2025-10-27 at 20 01 03_e94881db](https://github.com/user-attachments/assets/7fba6ed2-a02c-42bc-85f7-22dd28d3ee09)
+
+
