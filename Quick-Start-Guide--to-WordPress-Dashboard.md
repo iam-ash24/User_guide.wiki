@@ -54,8 +54,8 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 ##  3.Creating Your First Post
 
-  For Creating Your First Post
-*  Go to Posts → Add Post   .
+   **To Creating Your First Post:**
+*  Go to Posts → Add Post.
 
 * Enter a Title for your post.
 
@@ -71,6 +71,7 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 ###  4.Adding Media 
 
+  **To Adding Media:**
 
 * Click Media → Add Media File.
 
@@ -83,7 +84,7 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 ## 5.Customizing Your site Appearance
 
-
+  **To Customize Your Site:**
 * Go to Appearance → Themes to change the overall design.
 
 * Click Customize to adjust your site’s colors, fonts, and layout.
@@ -91,8 +92,8 @@ The WordPress Dashboard is the central control panel where you can manage your w
 ![WhatsApp Image 2025-10-27 at 19 19 13_75c962f4](https://github.com/user-attachments/assets/258fba46-1393-4d66-8bae-ded2bc693096)
 
 ## 6.Installing Plugins
- 
 
+**To Install Plugins:**
 * Go to Plugins → Add New.
 
 * Search for a plugin .
@@ -114,7 +115,7 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 
  ##  7. Managing Users
-
+     **To Manage Users:**
 * Go to Users → Add New.
 
 * Enter the person’s email or username.
