@@ -115,7 +115,9 @@ The WordPress Dashboard is the central control panel where you can manage your w
 
 
  ##  7. Managing Users
-     **To Manage Users:**
+
+ **To Manage Users:**
+
 * Go to Users → Add New.
 
 * Enter the person’s email or username.
