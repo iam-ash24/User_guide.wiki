@@ -1,17 +1,4 @@
-'''mermaid
-flowchart TD
-    A([Start]) --> B[Open the Application]
-    B --> C[Login or Create an Account]
-    C --> D[Browse Products]
-    D --> E[Select a Product]
-    E --> F[Add Product to Cart]
-    F --> G[Review Order Details]
-    G --> H[Choose a Payment Method]
-    H --> I[Confirm Your Order]
-    I --> J{Was the Order Successful?}
-    J -- No -->K[Try Again]
-    J -- Yes -->L[Order Successfully Placed]
-    L --> M[Order is Processed By Vendor]
-    M --> N[Product is Delivered}
-    N --> O([End])
-'''
+
+<img width="1500" height="3000" alt="Order Processing Workflow-2026-04-10-105145" src="https://github.com/user-attachments/assets/822bcad3-e5b2-4a69-9121-672160e0b47c" />
+
+
